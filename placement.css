@@ -1,0 +1,685 @@
+/* ==========================================================================
+   GLOBAL RESET CONFIG & MASTER INTER FONTS INTEGRATION (EXACT SYNC)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.placement-body-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-content-area {
+    flex-grow: 1;
+}
+
+/* ==========================================================================
+   TOP ANNOUNCEMENT BAR (EXACT SYNC WITH GATE PAGE)
+   ========================================================================== */
+.top-bar {
+    background-color: #0b1e47;
+    color: #f1f5f9;
+    font-size: 11px;
+    padding: 12px 24px; /* Pure edge horizontal stretch configuration standard */
+    width: 100%;
+}
+
+.top-container {
+    display: flex;
+    justify-content: space-between; /* Strictly forces Address to absolute left, Phone to right */
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+}
+
+.top-bar-left, .top-bar-right {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.top-bar i {
+    color: #f59e0b;
+    margin-right: 8px;
+    font-size: 12px;
+}
+
+/* ==========================================================================
+   NAVIGATION MASTER HEADER (EXACT SYNC WITH GATE PAGE)
+   ========================================================================== */
+.main-header {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 16px 24px; /* Uniform page boundary spaces matching rules */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.logo-area h2 {
+    color: #0b1e47;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+.logo-area .accent-text {
+    color: #f59e0b;
+}
+
+.logo-subtag {
+    font-size: 10px;
+    color: #64748b;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+    color: #0b1e47;
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid #0b1e47;
+    color: #0b1e47 !important;
+    padding-bottom: 4px;
+}
+
+.apply-btn {
+    background-color: #f59e0b;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-weight: 900;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(245, 158, 11, 0.2);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.apply-btn:hover {
+    transform: translateY(-2px);
+    background-color: #d97706;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.4);
+}
+
+/* ==========================================================================
+   DYNAMIC HERO PAGE BANNER FLUID WIDTH
+   ========================================================================== */
+.page-banner {
+    position: relative;
+    background-image: linear-gradient(rgba(11, 30, 71, 0.85), rgba(11, 30, 71, 0.85)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    width: 100%;
+}
+
+.banner-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.banner-content h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.breadcrumb-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.banner-content p {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: #cbd5e1;
+}
+
+.orange-indicator-line {
+    width: 42px;
+    height: 3px;
+    background-color: #ff7b00;
+    margin-top: 6px;
+    border-radius: 2px;
+}
+
+.section-sub-heading {
+    text-align: center;
+    font-size: 13.5px;
+    color: #64748b;
+    margin-top: -30px;
+    margin-bottom: 40px;
+}
+
+/* ==========================================================================
+   STATS OVERVIEW GRID WITH CARD EFFECTS
+   ========================================================================== */
+.stats {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.stat-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 35px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #e2e8f0;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.06);
+    border-color: #cbd5e1;
+}
+
+.stat-card i {
+    font-size: 32px;
+    color: #0b1e47;
+    margin-bottom: 15px;
+}
+
+.stat-card h2 {
+    color: #ff6600;
+    font-size: 34px;
+    font-weight: 900;
+    margin: 6px 0;
+}
+
+.stat-card p {
+    color: #0b1e47;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.stat-desc-text {
+    display: block;
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 6px;
+}
+
+/* ==========================================================================
+   RECRUITERS BRAND IMAGES MATRIX 
+   ========================================================================== */
+.recruiters {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.recruiters h2 {
+    color: #0b1e47;
+    margin-bottom: 40px;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.logo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.logo-card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+    border-color: #cbd5e1;
+}
+
+.logo-card img {
+    width: 100px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.logo-card h4 {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 800;
+    color: #0b1e47;
+}
+
+.company-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.company-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    background: white;
+}
+
+.company-card img {
+    width: 100px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.company-card h3 {
+    color: #102747;
+    font-size: 16px;
+}
+/* ==========================================================================
+   SUCCESSFUL STUDENTS GALLERY SYSTEM WITH HOVER LIFT
+   ========================================================================== */
+.students {
+    padding: 80px 8%;
+}
+
+.students h2 {
+    text-align: center;
+    color: #0b1e47;
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.student-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.student-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.student-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(0,0,0,0.07);
+    border-color: #cbd5e1;
+}
+
+.student-card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 16px;
+    border: 3px solid #f1f5f9;
+    transition: border-color 0.3s ease;
+}
+
+.student-card:hover img {
+    border-color: #f59e0b;
+}
+
+.student-card h3 {
+    font-size: 15px;
+    color: #0b1e47;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.dept-text {
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.student-card h4 {
+    color: #f59e0b;
+    font-size: 13.5px;
+    font-weight: 800;
+    margin-top: 8px;
+    background-color: #fffbeb;
+    display: inline-block;
+    padding: 2px 12px;
+    border-radius: 12px;
+}
+
+/* ==========================================================================
+   TESTIMONIAL BLUE COMPONENT AREA
+   ========================================================================== */
+.testimonial {
+    background: #0b1e47;
+    color: white;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.testimonial h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+    font-weight: 900;
+}
+
+.testimonial-box {
+    max-width: 700px;
+    margin: auto;
+}
+
+.quote-icon-style {
+    font-size: 32px;
+    color: #f59e0b;
+    opacity: 0.6;
+    margin-bottom: 12px;
+}
+
+.testimonial p {
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.7;
+    color: #cbd5e1;
+}
+
+#name {
+    margin-top: 16px;
+    font-size: 14px;
+    color: #f59e0b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ==========================================================================
+   PLACEMENT PROCESS TIMELINE STEPS
+   ========================================================================== */
+.process {
+    padding: 80px 8%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.process h2 {
+    text-align: center;
+    color: #0b1e47;
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.timeline {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.step {
+    background: #f8fafc;
+    width: 220px;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.01);
+    transition: transform 0.3s ease;
+}
+
+.step:hover {
+    transform: translateY(-4px);
+}
+
+.step span {
+    display: inline-flex;
+    width: 48px;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+    background: #f59e0b;
+    color: white;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.step h3 {
+    font-size: 14.5px;
+    color: #0b1e47;
+    font-weight: 800;
+}
+
+/* ==========================================================================
+   JOIN CALL TO ACTION GRID STRIP
+   ========================================================================== */
+.join {
+    background: #f59e0b;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.join h2 {
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.join p {
+    font-size: 14px;
+    margin-top: 6px;
+    color: #fff3e0;
+}
+
+.join button {
+    margin-top: 20px;
+    padding: 12px 36px;
+    border: none;
+    background: #0b1e47;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 900;
+    text-transform: uppercase;
+    transition: .3s ease;
+}
+
+.join button:hover {
+    transform: scale(1.04);
+    box-shadow: 0 4px 15px rgba(11, 30, 71, 0.25);
+}
+
+/* ==========================================================================
+   UNIFIED ACADEMY 4-COLUMN FOOTER SYSTEM
+   ========================================================================== */
+.main-footer {
+    background-color: #0b1e47;
+    color: #cbd5e1;
+    padding: 60px 8% 30px;
+    border-top: 4px solid #f59e0b;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr;
+    gap: 40px;
+}
+
+.space-y-col h5 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: -0.01em;
+}
+
+.footer-desc {
+    font-size: 10px;
+    color: #f59e0b;
+    font-style: italic;
+    font-weight: 600;
+    margin-top: 4px;
+    margin-bottom: 12px;
+}
+
+.footer-tagline {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+.footer-title {
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #f59e0b;
+}
+
+.footer-contact-details p {
+    font-size: 12px;
+    color: #cbd5e1;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.footer-contact-details i {
+    color: #f59e0b;
+    width: 20px;
+}
+
+.footer-copyright {
+    max-width: 1200px;
+    margin: 48px auto 0;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* ==========================================================================
+   RESPONSIVE DATA SCREEN PARAMETERS
+   ========================================================================== */
+@media(max-width: 1024px) {
+    .main-header { padding: 16px 16px; }
+    .footer-container { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 992px) {
+    .top-container { flex-direction: column; text-align: center; gap: 10px; padding: 4px 0; }
+    .main-header { flex-direction: column; padding: 15px; text-align: center; }
+    .nav-links { margin: 15px 0; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .banner-content { flex-direction: column; text-align: center; gap: 6px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .student-container { grid-template-columns: repeat(2, 1fr); }
+    .logo-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .footer-container { grid-template-columns: 1fr; text-align: center; }
+    .footer-contact-details p { text-align: center; }
+}
+
+@media(max-width: 768px) {
+    .top-bar { display: none; }
+}
+
+@media(max-width: 480px) {
+    .stats { grid-template-columns: 1fr; }
+    .logo-grid { grid-template-columns: 1fr; }
+    .student-container { grid-template-columns: 1fr; }
+}

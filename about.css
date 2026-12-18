@@ -1,0 +1,572 @@
+/* ==========================================
+   GLOBAL RESET CONFIG & CORPORATE LIGHT THEME
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8fafc; /* Premium clean off-white backdrop */
+    color: #334155;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+.para-justify {
+    text-align: justify;
+}
+
+/* TOP ANNOUNCEMENT BAR (DARK ROYAL BLUE) */
+.top-bar {
+    background-color: #0b1e47;
+    color: #f1f5f9;
+    font-size: 12px;
+    padding: 12px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.top-bar i {
+    color: #f59e0b;
+    margin-right: 4px;
+}
+
+/* STICKY GLASS-EFFECT NAVIGATION HEADER */
+.main-header {
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 16px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.logo-area h1 {
+    color: #0b1e47;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+.logo-area .accent-text {
+    color: #f59e0b;
+}
+
+.logo-area p {
+    font-size: 10px;
+    color: #64748b;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #0b1e47;
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid #0b1e47;
+    padding-bottom: 4px;
+}
+
+/* PREMIUM ENROLL CTA BUTTON WITH HOVER LIFT */
+.btn-enroll {
+    background-color: #f59e0b;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-weight: 900;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(245, 158, 11, 0.2);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-enroll:hover {
+    transform: translateY(-2px);
+    background-color: #d97706;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.4);
+}
+
+/* ==========================================================================
+   DYNAMIC IMAGE HERO BANNER 
+   ========================================================================== */
+.page-banner {
+    position: relative;
+    /* Custom High Quality Academic/Corporate Banner Backdrop Image mapping logs */
+    background-image: linear-gradient(rgba(11, 30, 71, 0.85), rgba(11, 30, 71, 0.85)), url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1200&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.banner-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.banner-content h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #ffffff !important;
+}
+
+.breadcrumb-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.banner-content p {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: #cbd5e1 !important;
+}
+
+/* Exact Cursor target custom orange line layout marker matching layout profiles */
+.orange-indicator-line {
+    width: 42px;
+    height: 3px;
+    background-color: #ff7b00;
+    margin-top: 6px;
+    border-radius: 2px;
+}
+/* INTRO TWO-COLUMN LAYOUT */
+.intro-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 48px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.intro-text h3 {
+    font-size: 26px;
+    font-weight: 900;
+    color: #0b1e47;
+    margin-bottom: 16px;
+    letter-spacing: -0.01em;
+}
+
+.intro-text p {
+    font-size: 14.5px;
+    color: #475569;
+    margin-bottom: 20px;
+    text-justify: inter-word;
+}
+
+/* VISION AND SYNONYM CARDS WITH LIGHT SHADOW LIFT */
+.vision-card {
+    background: linear-gradient(135deg, #0b1e47 0%, #1e3a8a 100%);
+    color: #ffffff;
+    padding: 32px 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 28px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vision-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px -5px rgba(11, 30, 71, 0.3);
+}
+
+.vision-card h4 {
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    letter-spacing: 0.05em;
+}
+
+.vision-card h4 i {
+    color: #f59e0b;
+    margin-right: 8px;
+}
+
+.vision-card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.vision-card li {
+    margin-bottom: 10px;
+}
+
+.synonym-card {
+    background: #ffffff;
+    padding: 32px 24px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+}
+
+.synonym-card:hover {
+    transform: translateY(-4px);
+    border-color: #cbd5e1;
+    box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.synonym-card h4 {
+    font-size: 15px;
+    font-weight: 800;
+    color: #0b1e47;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 0.02em;
+}
+
+.synonym-card p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* 6 POINT MANTRA LIGHT BLUE SLATE WITH WHITE CARDS */
+.mantra-container {
+    background-color: #f1f5f9; /* Light slate block border split */
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 80px 48px;
+}
+
+.mantra-header {
+    text-align: center;
+    margin-bottom: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mantra-header h3 {
+    font-size: 24px;
+    font-weight: 900;
+    color: #0b1e47;
+    text-transform: uppercase;
+}
+
+.title-divider-white {
+    width: 40px;
+    height: 4px;
+    background-color: #f59e0b;
+    margin-top: 12px;
+    border-radius: 2px;
+}
+
+.mantra-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+}
+
+.mantra-box {
+    background-color: #ffffff;
+    padding: 28px 24px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    gap: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* MODERN POP-UP ON SUCCESS MANTRA CARDS */
+.mantra-box:hover {
+    transform: translateY(-5px);
+    border-color: #cbd5e1;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.06);
+}
+
+.mantra-box .num {
+    color: #f59e0b;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.mantra-box p {
+    font-size: 13px;
+    color: #475569;
+    font-weight: 500;
+}
+
+/* PERSONALITY SCIENTIFIC AREA */
+.personality-area {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 80px 16px;
+    text-align: center;
+}
+
+.personality-area h4 {
+    font-size: 20px;
+    font-weight: 900;
+    color: #0b1e47;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    letter-spacing: -0.01em;
+}
+
+.personality-area p {
+    font-size: 13.5px;
+    color: #475569;
+    line-height: 1.7;
+}
+
+/* UNIFIED MULTI-COLUMN MATCHING FOOTER */
+.main-footer {
+    background-color: #0b1e47;
+    color: #cbd5e1;
+    padding: 80px 48px 32px;
+    border-top: 4px solid #f59e0b;
+    margin-top: auto;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr;
+    gap: 40px;
+}
+
+.footer-col h5 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: -0.01em;
+    margin-bottom: 4px;
+}
+
+.footer-desc {
+    font-size: 10px;
+    color: #f59e0b;
+    font-style: italic;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.footer-tagline {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #94a3b8;
+}
+
+.footer-title {
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #f59e0b;
+}
+
+.contact-col .contact-detail {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 12px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.contact-col i {
+    color: #f59e0b;
+    width: 20px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.social-icon {
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+    background-color: #f59e0b;
+    color: #0b1e47;
+}
+
+.footer-copyright {
+    max-width: 1200px;
+    margin: 48px auto 0;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* ==========================================
+   CONVENIENT TRAINING BATCHES - POP-UP EFFECTS
+   ========================================== */
+.batch-infrastructure-area {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 48px;
+}
+
+.inner-section-title {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.batches-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+}
+
+/* CARDS POP-UP LIFT WITH SMOOTH TRANSITION EFFECTS */
+.batch-card {
+    background-color: #ffffff;
+    border-left: 5px solid #f59e0b; /* Thick golden orange dynamic indicator */
+    border-top: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 32px 24px;
+    border-radius: 0 16px 16px 0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+/* MOUSE HOVER PANNUM BODHU GLOW MATTHUM LIFT MECHANISM */
+.batch-card:hover {
+    transform: translateY(-6px);
+    border-left-color: #0b1e47; /* Hover pannumpodhu brand color-ku maarum */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.06), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.batch-card h5 {
+    color: #0b1e47;
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    transition: color 0.2s ease;
+}
+
+.batch-card:hover h5 {
+    color: #f59e0b; /* Heading highlights to gold on hover */
+}
+
+.batch-card p {
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Responsive adjustment for clean mobile scaling */
+@media (max-width: 768px) {
+    .batch-infrastructure-area {
+        padding: 48px 16px;
+    }
+    .batch-card {
+        text-align: left; /* Keeps text clean even if header aligns center */
+    }
+}
+
+/* RESPONSIVE BREAKPOINT CONFIGS */
+@media (max-width: 1024px) {
+    .nav-links {
+        display: none;
+    }
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .top-bar, .main-header, .intro-container, .mantra-container, .main-footer {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+        padding: 32px 16px;
+        text-align: center;
+    }
+    .personality-area p {
+        text-align: left;
+    }
+    .contact-col .contact-detail {
+        text-align: center;
+    }
+    .footer-socials {
+        justify-content: center;
+    }
+}
